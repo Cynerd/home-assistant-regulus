@@ -1,0 +1,11 @@
+{
+  "identity": {
+    "domain": "regulusbox",
+    "title": "RegulusBox Integration",
+    "prefix": "RegulusBox",
+    "owner": "Cynerd",
+    "repository": "home-assistant-regulus",
+    "author": "Karel Kočí"
+  },
+  "skipped": ["readme-seals"]
+}

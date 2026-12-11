@@ -1,0 +1,18 @@
+{
+  "domain": "regulusbox",
+  "name": "RegulusBox Integration",
+  "categories": [
+    "climate.heat_pumps_air_conditioning",
+    "climate.water_heaters"
+  ],
+  "codeowners": [
+    "@Cynerd"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/Cynerd/home-assistant-regulus",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Cynerd/home-assistant-regulus/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
